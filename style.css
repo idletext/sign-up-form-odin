@@ -8,10 +8,10 @@
 *{
     margin: 0;
 }
+
 .container{
     display: flex;
     min-height: 100vh;
-
 }
 
 .left-panel{
@@ -31,26 +31,37 @@
     background-color: rgba(0, 0, 0, 0.4);
     margin-top: 100px;
     color: white;
-    font-size: 60px;
+    font-size: 40px;
     font-family: "Norse Bold";
+    padding: 10px;
 }
 
 .odin-logo{
-    width: 150px;
+    width: 100px;
     height: auto;
 }
 
 .right-panel{
     display: flex;
-    flex-direction: column;
     flex: 4;
-    background-color: white;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .top-container{
+    display: flex;
+    flex-grow: 1;
     background-color: gray;
 }
 
+.form-container{
+    display: flex;
+    flex-grow: 1;
+}
+
 .bottom-container{
+    display: flex;
+    flex-grow: 1;
     background-color: black;
+  
 }
