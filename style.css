@@ -5,6 +5,39 @@
     font-style: normal;
 }
 
+*{
+    margin: 0;
+}
 .container{
     display: flex;
+    min-height: 100vh;
+
+}
+
+.left-panel{
+    flex:auto;
+    display:flex;
+    flex-direction: column;
+    background-image: url("images/halie-west-25xggax4bSA-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+    border: none;
+}   
+
+.logo-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.4);
+    margin-top: 100px;
+    color: white;
+}
+
+.odin-logo{
+    
+}
+
+
+.right-panel{
+
 }
