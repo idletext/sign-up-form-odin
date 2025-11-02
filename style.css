@@ -40,7 +40,17 @@
     height: auto;
 }
 
-
 .right-panel{
+    display: flex;
+    flex-direction: column;
+    flex: 4;
+    background-color: white;
+}
 
+.top-container{
+    background-color: gray;
+}
+
+.bottom-container{
+    background-color: black;
 }
