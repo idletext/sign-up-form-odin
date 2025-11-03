@@ -100,17 +100,46 @@ input {
     display: flex;
     flex-direction: column; /* stacks label + input vertically */
     padding: 10px 30px;
-    
-}
-
-.form-row{
-    display: flex;
-    flex-direction: row;
 }
 
 .bottom-container{
     display: flex;
     flex-grow: 1;
     flex-direction: column;
+    justify-content: flex-start;
     background-color: rgba(0, 0, 0, 0.06);
+}
+
+.bottom-children{
+    margin: 30px 30px;
+}
+
+.bottom-children > a {
+    padding: 0px  7px;
+    
+    text-decoration: none;
+    color:rgb(78, 99, 63);
+    font-weight: bold;
+}
+
+.bottom-children > p {
+    font-weight: 500;
+}
+
+.create-account{
+    background-color: rgb(78, 99, 63);
+    border: none;
+    padding: 15px 50px;             
+    border-radius: 8px;      
+    box-sizing: border-box; 
+    box-shadow: 5px 5px 5px rgb(0 0 0 / 15%);
+
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+#row{
+    display: flex;
+    flex-direction: row;
 }
